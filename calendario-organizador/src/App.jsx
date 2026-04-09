@@ -688,8 +688,6 @@ function EventModal({date,event,mob,onClose,onSave,onDelete}){
 const modalInput={width:"100%",padding:"10px 14px",borderRadius:10,fontSize:14,background:"#f8fafc",border:"1.5px solid #e2e8f0",color:"#0f172a",outline:"none",fontFamily:"'Outfit',sans-serif",transition:"border .15s"};
 const modalLabel={fontSize:12,fontWeight:600,color:"#64748b",marginBottom:4,display:"block",fontFamily:"'Outfit',sans-serif"};
 
-function roundNext15(){const d=new Date();d.setMinutes(d.getMinutes()+(15-d.getMinutes()%15),0,0);return d;}
-
 // ═══════════════════════════════════════════
 // STYLES
 // ═══════════════════════════════════════════
